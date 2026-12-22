@@ -47,7 +47,7 @@ $('closeDlg').onclick=closeDlg;$('dialog').addEventListener('click',e=>{if(e.tar
 function totals(cost){return cost.reduce((a,b)=>a+b,0)}
 function getSteps(){return state.scene==='first'?FIRST:SECOND}
 function getIdx(){return state.scene==='first'?state.first:state.second}
-function asset(file){return 'assets/'+file}
+function asset(file){return file}
 function canPay(cost){return ['home','work','growth'].every((k,i)=>state.balances[k]>=cost[i])}
 function fmt(x){return Number(x||0).toLocaleString('ru-RU')}
 function costHtml(cost){return `<div class="price"><span class="cost">🏠 ${fmt(cost[0])}</span><span class="cost">💼 ${fmt(cost[1])}</span><span class="cost">📚 ${fmt(cost[2])}</span><span class="cost">Итого: ${fmt(totals(cost))}</span></div>`}
