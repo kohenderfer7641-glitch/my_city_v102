@@ -1,0 +1,36 @@
+{
+  "app": "Мой город · Живой мир",
+  "release": "1.0.2-test3000",
+  "first_location": {
+    "steps": 9,
+    "total": 2610,
+    "approved_images": 10,
+    "castle_wall_visuals": "approved visuals for stages 7, 8, 9 (fixed in 1.0.1)"
+  },
+  "second_location": {
+    "steps": 17,
+    "total": 7560,
+    "branch": [
+      "church",
+      "watchtower"
+    ],
+    "visual_fixes": {
+      "frame_06": "approved farm image, no windmill",
+      "frame_12": "approved stable image, distinct from frame_15"
+    }
+  },
+  "difficulty_rewards": [
+    5,
+    15,
+    30,
+    3000
+  ],
+  "test_grant": {
+    "home": 1000,
+    "work": 1000,
+    "growth": 1000
+  },
+  "exchange_ratio": "2:1",
+  "isolated_test_save": true,
+  "previous_local_storage_untouched": true
+}
